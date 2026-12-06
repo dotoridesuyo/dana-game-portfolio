@@ -29,6 +29,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html app.js projects.js layout-core.js editor.html editor.js style.css start.css editor.css portfolio-pages.css .nojekyll mist-train-concept.html _site/
+          cp -r my-second-dawn _site/
           unzip -q assets.zip -d _site/
           if [ -f art-gallery.zip ]; then
             unzip -q art-gallery.zip -d _site/
